@@ -1,5 +1,3 @@
-# workshop ideas
-
 ## Fundamentals
 
 - what is "this" ✔
@@ -8,7 +6,7 @@
 
 ## Design
 
-- tdd
+- tdd ✔
 - immutability
 - parse, don't validate
 - solid
