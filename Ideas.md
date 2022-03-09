@@ -1,7 +1,7 @@
 ## Fundamentals
 
 - what is "this" ✔
-- closures or how to curry
+- closures or how to curry ✔
 - inheritance chain
 
 ## Design
