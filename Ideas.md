@@ -7,7 +7,7 @@
 ## Design
 
 - tdd ✔
-- immutability
+- immutability ✔
 - parse, don't validate
 - solid
 - type theory
