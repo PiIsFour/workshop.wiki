@@ -2,7 +2,7 @@
 
 - what is "this" ✔
 - closures or how to curry ✔
-- inheritance chain
+- inheritance chain ▶
 
 ## Design
 
@@ -15,6 +15,6 @@
 ## Box Programming
 
 - hello box, whats a functor ✔
-- applicatives or how to stack boxes ▶
+- applicatives or how to stack boxes ✔
 - the dreded monad, but nothing new
 - the power of lazy
