@@ -2,13 +2,13 @@
 
 - what is "this" ✔
 - closures or how to curry ✔
-- inheritance chain ▶
+- inheritance chain ✔
 
 ## Design
 
 - tdd ✔
 - immutability ✔
-- parse, don't validate
+- parse, don't validate ▶
 - solid
 - type theory
 
