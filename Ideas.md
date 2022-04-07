@@ -3,6 +3,8 @@
 - what is "this" ✔
 - closures or how to curry ✔
 - inheritance chain ✔
+- raw loops
+- primitive obsession
 
 ## Design
 
